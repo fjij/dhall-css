@@ -1,0 +1,1 @@
+{ property : Text, value : Text }
