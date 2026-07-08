@@ -96,5 +96,5 @@ nix fmt
 ### Running Tests
 
 ```sh
-dhall <<< './CSS/tests.dhall'
+echo './CSS/tests.dhall' | dhall
 ```
